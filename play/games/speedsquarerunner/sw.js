@@ -1,0 +1,1 @@
+No Content: https://gamebolte.com/games/speedsquarerunner/sw.js
